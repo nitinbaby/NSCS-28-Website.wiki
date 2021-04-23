@@ -1,1 +1,1 @@
-Welcome to the NSCS-28-Website wiki!
+This is the Wiki Page
